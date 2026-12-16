@@ -1,0 +1,21 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: マーケットプレイスとプラグインの形式を確かめる
+        run: npx -y @anthropic-ai/claude-code plugin validate . && npx -y @anthropic-ai/claude-code plugin validate ./plugins/flow
+      - name: 雛形の決まりを確かめる
+        run: node scripts/check-structure.mjs
+      - name: ルーティングが毎回同じ結果になるかを確かめる
+        run: bash scripts/test-route.sh
