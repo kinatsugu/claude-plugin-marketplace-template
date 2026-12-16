@@ -1,0 +1,10 @@
+{
+  "name": "flow",
+  "version": "0.1.0",
+  "description": "やりたいことを1行で渡すと、スクリプトが決まった手順書（プレイブック）を選び、その手順どおりに作業するサンプルプラグイン",
+  "author": {
+    "name": "kinatsugu"
+  },
+  "license": "MIT",
+  "keywords": ["router", "playbook", "workflow", "template"]
+}

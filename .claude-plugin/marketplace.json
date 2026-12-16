@@ -1,0 +1,14 @@
+{
+  "name": "kinatsugu-plugins",
+  "description": "ルーター、プレイブック、原則で組み立てた Claude Code プラグインマーケットプレイスの雛形",
+  "owner": {
+    "name": "kinatsugu"
+  },
+  "plugins": [
+    {
+      "name": "flow",
+      "source": "./plugins/flow",
+      "description": "やりたいことを1行で渡すと、スクリプトが決まった手順書（プレイブック）を選び、その手順どおりに作業するサンプルプラグイン"
+    }
+  ]
+}

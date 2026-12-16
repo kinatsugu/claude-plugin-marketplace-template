@@ -1,0 +1,8 @@
+# ルーティング表。上の行から順に調べ、最初に当てはまった行のプレイブックを選ぶ。
+# 形式: プレイブック名<TAB>キーワードをカンマで区切ったもの
+# 英字は小文字で書く（入力は小文字にそろえてから比べる）。
+# どの行にも当てはまらないときは plan-first を選ぶ。
+bug-fix	バグ,不具合,エラー,落ちる,壊れ,動かない,bug,fix,error,crash
+investigation	調べ,調査,原因,なぜ,仕組み,読んで,investigate,why
+docs	ドキュメント,readme,説明文,文章,推敲,docs,document
+feature	追加,作って,作りたい,実装,機能,add,implement,feature

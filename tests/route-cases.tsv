@@ -1,0 +1,16 @@
+# ルーティングのテストケース。同じ入力からは、いつも同じプレイブックが選ばれることを確かめる。
+# 形式: 入力<TAB>期待するプレイブック
+ログイン画面のバグを直したい	bug-fix
+保存ボタンを押すとエラーになる	bug-fix
+アプリが起動直後に落ちる	bug-fix
+Fix the crash on startup	bug-fix
+なぜ遅いのか調べて	investigation
+この関数の仕組みを読んで説明して	investigation
+READMEを書き直したい	docs
+# 上の行が優先される。「エラー」を含むので bug-fix になる。docs にしたいときは @docs を付ける。
+エラーメッセージの文章を推敲して	bug-fix
+ダークモードを追加したい	feature
+Add CSV export	feature
+週報をまとめたい	plan-first
+@docs バグ報告のテンプレートを整える	docs
+  @investigation 何でも	investigation
