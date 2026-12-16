@@ -111,7 +111,3 @@ sequenceDiagram
 
 - キーワードは部分一致で調べます。たとえば `fix` は `prefix` にも当たります。誤って当たるときは、キーワードを長くするか `@名前` で指定してください。
 - この環境では Claude にログインできないため、実際のセッションでの動作は確かめていません。確かめたのは、`claude plugin validate`、`claude plugin install`、`claude plugin details` と、上の2つのスクリプトです。
-
-## ライセンス
-
-MIT

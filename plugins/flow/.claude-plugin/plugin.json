@@ -5,6 +5,10 @@
   "author": {
     "name": "kinatsugu"
   },
-  "license": "MIT",
-  "keywords": ["router", "playbook", "workflow", "template"]
+  "keywords": [
+    "router",
+    "playbook",
+    "workflow",
+    "template"
+  ]
 }
